@@ -59,7 +59,7 @@ A full-stack mock e-commerce shopping cart application built with React (fronten
    cd backend
    npm run dev
    ```
-   The backend will run on http://localhost:5000
+   The backend will run on http://localhost:cd5000
 
 2. Start the frontend:
    ```bash
